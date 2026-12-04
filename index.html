@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N-MER Therapeutics | Vaccine &amp; protein design consulting, organ-on-chip distribution</title>
+<meta name="description" content="N-MER Therapeutics: consulting in vaccine and antigen design, mRNA medicines and protein design, and US distribution of Anivance organ-on-chip systems. Led by Yen-Ting (Jack) Lai, PhD.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f6e74'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' font-weight='bold' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<style>body{margin:0;background:#fff}html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+
+.nmer{--ink:#14213a;--muted:#55627a;--line:#dde3ec;--wash:#f4f7fa;--accent:#0f6e74;--accent-2:#2f4b9a;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);
+  font-size:17px;line-height:1.6;max-width:1080px;margin:0 auto;padding:0 24px;box-sizing:border-box;text-align:left}
+.nmer *,.nmer *::before,.nmer *::after{box-sizing:border-box}
+.nmer h1,.nmer h2,.nmer h3{font-family:'Source Serif 4',Georgia,serif;color:var(--ink);margin:0;letter-spacing:-.01em;text-transform:none}
+.nmer p{margin:0 0 1em}
+.nmer a{color:var(--accent);text-decoration:none}
+.nmer a:hover{text-decoration:underline}
+
+.nmer .nm-top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);gap:16px;flex-wrap:wrap}
+.nmer .nm-brand{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:21px;color:var(--ink)}
+.nmer .nm-brand span{color:var(--accent)}
+.nmer .nm-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+.nmer .nm-nav a{color:var(--muted)}
+.nmer .nm-nav a:hover{color:var(--accent);text-decoration:none}
+
+.nmer .nm-hero{padding:72px 0 56px;max-width:780px}
+.nmer .nm-eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.nmer .nm-hero h1{font-size:clamp(34px,5vw,50px);line-height:1.12;font-weight:600;margin-bottom:20px}
+.nmer .nm-hero p{font-size:19px;color:var(--muted);max-width:680px}
+.nmer .nm-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.nmer .nm-btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:500;font-size:15px;border:1px solid var(--accent);transition:background .15s}
+.nmer .nm-btn.primary{background:var(--accent);color:#fff}
+.nmer .nm-btn.primary:hover{background:#0b585d;text-decoration:none}
+.nmer .nm-btn.ghost{color:var(--accent);background:#fff}
+.nmer .nm-btn.ghost:hover{background:var(--wash);text-decoration:none}
+
+.nmer .nm-section{padding:56px 0;border-top:1px solid var(--line)}
+.nmer .nm-section > h2{font-size:30px;font-weight:600;margin-bottom:8px}
+.nmer .nm-lede{color:var(--muted);max-width:720px;margin-bottom:32px}
+
+.nmer .nm-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.nmer .nm-card{border:1px solid var(--line);border-radius:10px;padding:30px;background:#fff;display:flex;flex-direction:column}
+.nmer .nm-card .nm-tag{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.nmer .nm-card.c1 .nm-tag{color:var(--accent-2)}
+.nmer .nm-card.c2 .nm-tag{color:var(--accent)}
+.nmer .nm-card.c1{border-top:4px solid var(--accent-2)}
+.nmer .nm-card.c2{border-top:4px solid var(--accent)}
+.nmer .nm-card h3{font-size:24px;font-weight:600;margin-bottom:12px}
+.nmer .nm-card ul{margin:4px 0 20px;padding-left:0;list-style:none}
+.nmer .nm-card li{position:relative;padding-left:20px;margin-bottom:8px;color:var(--ink)}
+.nmer .nm-card li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.35}
+.nmer .nm-card.c1 li::before{background:var(--accent-2);opacity:.6}
+.nmer .nm-card.c2 li::before{background:var(--accent);opacity:.6}
+.nmer .nm-card .nm-more{margin-top:auto;font-weight:500}
+.nmer .nm-note{font-size:14px;color:var(--muted);background:var(--wash);border-radius:6px;padding:12px 14px;margin:0 0 18px}
+
+.nmer .nm-about{display:grid;grid-template-columns:1.55fr 1fr;gap:44px;align-items:start}
+.nmer .nm-about h3{font-size:24px;font-weight:600;margin-bottom:4px}
+.nmer .nm-role{color:var(--muted);margin-bottom:18px}
+.nmer .nm-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.nmer .nm-stat{background:var(--wash);border-radius:8px;padding:18px}
+.nmer .nm-stat b{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:30px;font-weight:600;line-height:1.1;color:var(--accent)}
+.nmer .nm-stat span{font-size:14px;color:var(--muted)}
+.nmer .nm-edu{font-size:15px;color:var(--muted);border-left:3px solid var(--line);padding-left:14px}
+.nmer .nm-edu div{margin-bottom:4px}
+
+.nmer .nm-contact{text-align:left;background:var(--ink);color:#e9eef6;border-radius:12px;padding:44px;margin:8px 0 48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.nmer .nm-contact h2{color:#fff;font-size:28px;margin-bottom:6px}
+.nmer .nm-contact p{margin:0;color:#b9c4d6}
+.nmer .nm-contact .nm-btn.primary{background:#fff;color:var(--ink);border-color:#fff}
+.nmer .nm-contact .nm-btn.primary:hover{background:#e6ecf4}
+
+.nmer .nm-foot{border-top:1px solid var(--line);padding:22px 0 34px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:820px){
+  .nmer .nm-grid,.nmer .nm-about{grid-template-columns:1fr}
+  .nmer .nm-hero{padding:48px 0 40px}
+  .nmer .nm-contact{padding:30px}
+  .nmer .nm-nav{gap:16px}
+}
+</style>
+
+<div class="nmer">
+
+  <header class="nm-top">
+    <div class="nm-brand">N-MER <span>Therapeutics</span></div>
+    <nav class="nm-nav">
+      <a href="#consulting">Consulting</a>
+      <a href="#anivance">Organ-on-chip</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="nm-hero">
+    <div class="nm-eyebrow">Vaccines · Protein design · Microphysiological systems</div>
+    <h1>Structure-based science for vaccines, mRNA medicines and better in-vitro models</h1>
+    <p>N-MER Therapeutics provides scientific consulting in vaccine and antigen design, mRNA medicines and protein engineering, and is the independent US distributor of Anivance organ-on-chip systems.</p>
+    <div class="nm-btns">
+      <a class="nm-btn primary" href="mailto:jacklai@nmertx.com">Get in touch</a>
+      <a class="nm-btn ghost" href="#about">About Jack Lai</a>
+    </div>
+  </section>
+
+  <section class="nm-section" id="consulting">
+    <h2>What we do</h2>
+    <p class="nm-lede">Two lines of work, one scientific background: more than a decade designing and characterizing proteins for vaccines and therapeutics at the NIH and Moderna.</p>
+
+    <div class="nm-grid">
+      <article class="nm-card c1">
+        <div class="nm-tag">Biotech consulting</div>
+        <h3>Vaccines, antigens and protein design</h3>
+        <p>Hands-on advice for biotech teams and investors working on vaccines, mRNA medicines and engineered proteins.</p>
+        <ul>
+          <li>Structure-based vaccine antigen design and stabilization</li>
+          <li>mRNA vaccine and therapeutic program strategy, from construct design to IND support</li>
+          <li>AI-enabled protein design (AlphaFold, Rosetta) and design–test workflows</li>
+          <li>Antibody characterization: binding, epitope mapping, SPR and BLI</li>
+          <li>Building structural biology capability, including cryo-EM and crystallography</li>
+          <li>Infectious disease and cancer vaccine programs</li>
+        </ul>
+        <a class="nm-more" href="mailto:jacklai@nmertx.com?subject=Consulting%20inquiry">Discuss a project &rarr;</a>
+      </article>
+
+      <article class="nm-card c2" id="anivance">
+        <div class="nm-tag">US distribution</div>
+        <h3>Anivance organ-on-chip systems</h3>
+        <p>N-MER is the US distributor of organ-on-chip and microphysiological systems (MPS) from Anivance, including the MPS-LITE platform.</p>
+        <ul>
+          <li>Organ-on-chip models for human-relevant in-vitro research, including lung tissue</li>
+          <li>Product demonstrations and lab seminars</li>
+          <li>Help choosing cell types and setting up a first pilot study</li>
+          <li>US sales, quotes and point of contact</li>
+        </ul>
+        <p class="nm-note">N-MER LLC is an independent distributor and is not part of Anivance. Product names belong to Anivance.</p>
+        <a class="nm-more" href="https://anivance.io" target="_blank" rel="noopener">Visit Anivance &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="nm-section" id="about">
+    <h2>About</h2>
+    <p class="nm-lede">N-MER Therapeutics is led by Jack Lai.</p>
+
+    <div class="nm-about">
+      <div>
+        <h3>Yen-Ting &ldquo;Jack&rdquo; Lai, PhD</h3>
+        <div class="nm-role">Founder and consultant, N-MER LLC</div>
+        <p>Jack is a structural biologist and protein engineer who has spent his career turning protein structures into vaccines and medicines.</p>
+        <p>As Associate Director at <strong>Moderna</strong>, he built and led a team for structure-based antigen design, secured funding for and set up the company&rsquo;s cryo-EM and X-ray crystallography facility, and applied structural vaccinology to four vaccine programs that went on to clinical development (EBV, HSV, VZV and CMV).</p>
+        <p>Before that, as a project lead at the <strong>NIH Vaccine Research Center</strong>, he engineered HIV vaccine antigens and antibodies and solved the structure of the HIV drug fostemsavir bound to its target, work that supported a more potent second-generation analog developed with Bristol Myers Squibb. His postdoctoral research at <strong>UCLA</strong> and <strong>Arizona State University</strong> on designed protein cages was published in <em>Science</em> and <em>Nature Chemistry</em>.</p>
+        <div class="nm-btns">
+          <!-- CV link: upload your CV to this repository as cv.pdf (or replace with a Google Drive share link) -->
+          <a class="nm-btn primary" href="cv.pdf" target="_blank" rel="noopener">View full CV (PDF)</a>
+          <a class="nm-btn ghost" href="mailto:jacklai@nmertx.com">Email Jack</a>
+        </div>
+      </div>
+
+      <aside>
+        <div class="nm-stats">
+          <div class="nm-stat"><b>30+</b><span>peer-reviewed papers</span></div>
+          <div class="nm-stat"><b>24</b><span>h-index</span></div>
+          <div class="nm-stat"><b>2</b><span>issued US patents, plus applications</span></div>
+          <div class="nm-stat"><b>4</b><span>vaccine programs supported into the clinic</span></div>
+        </div>
+        <div class="nm-edu">
+          <div><strong>PhD, Bioengineering</strong> &middot; UCLA</div>
+          <div><strong>MS, Finance</strong> &middot; Boston College</div>
+          <div><strong>MS, Structural Biology</strong> &middot; National Tsing-Hua University</div>
+          <div><strong>MSE, Bioinformatics</strong> &middot; Chalmers University of Technology</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="nm-contact" id="contact">
+    <div>
+      <h2>Let&rsquo;s talk</h2>
+      <p>Consulting projects, organ-on-chip demos or quotes: <a href="mailto:jacklai@nmertx.com" style="color:#fff">jacklai@nmertx.com</a></p>
+    </div>
+    <a class="nm-btn primary" href="mailto:jacklai@nmertx.com">Send an email</a>
+  </section>
+
+  <footer class="nm-foot">
+    <span>&copy; 2026 N-MER LLC. All rights reserved.</span>
+    <span>N-MER Therapeutics &middot; nmertx.com</span>
+  </footer>
+
+</div>
+
+</body>
+</html>
